@@ -1,0 +1,35 @@
+mindcare/
+ ├─ pom.xml
+ ├─ src/main/java/com/mindcare/
+ │   ├─ MindCareApplication.java
+ │   ├─ config/SecurityConfig.java
+ │   ├─ data/SeedData.java
+ │   ├─ model/{User.java, Role.java, MoodEntry.java, Article.java, Staff.java, Clinic.java, PrivacySettings.java}
+ │   ├─ repo/{UserRepo.java, MoodRepo.java, ArticleRepo.java, StaffRepo.java, ClinicRepo.java}
+ │   ├─ service/{UserService.java, QuoteService.java, EmailService.java}
+ │   └─ web/
+ │       ├─ AuthController.java
+ │       ├─ DashboardController.java
+ │       ├─ MoodController.java
+ │       ├─ ArticleController.java
+ │       ├─ ToolsController.java
+ │       ├─ SupportController.java
+ │       ├─ ProfileController.java
+ │       └─ AdminController.java
+ └─ src/main/resources/
+     ├─ application.properties
+     └─ templates/
+         ├─ _layout.html
+         ├─ login.html
+         ├─ register.html
+         ├─ dashboard.html
+         ├─ mood.html
+         ├─ articles.html
+         ├─ tools.html
+         ├─ support.html
+         ├─ profile.html
+         ├─ privacy.html
+         └─ admin.html
+     └─ static/
+         ├─ css/styles.css
+         └─ js/breathe.js
